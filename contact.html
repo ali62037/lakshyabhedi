@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Lakshyabhedi Coaching Institute</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">L</div>
+                <div class="logo-text">
+                    <h1>Lakshyabhedi Coaching</h1>
+                    <p>Since 2018 | Patna</p>
+                </div>
+            </div>
+            
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="faculty.html">Our Faculties</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="admission.html">Admission</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav">
+            <button class="close-menu">&times;</button>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="faculty.html">Our Faculties</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="background: linear-gradient(rgba(255, 193, 7, 0.8), rgba(25, 118, 210, 0.8)); margin-top: 80px; padding: 100px 0 60px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p class="hero-description">Get in touch with us for admissions, queries, or any assistance</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section>
+        <div class="container">
+            <div class="contact-container">
+                <!-- Contact Details -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>We're here to help you with any questions about admissions, courses, or any other queries. Feel free to reach out to us through any of the following ways.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Institute Address</h4>
+                            <p>Road No.1, Shivshakti Nagar Chowk,<br>Bazar Samiti, Patna – 800006<br>Bihar, India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone Numbers</h4>
+                            <p><strong>Primary:</strong> 8709795750</p>
+                            <p><strong>Secondary:</strong> 7322859982</p>
+                            <p>Call during working hours for quick response</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Working Hours</h4>
+                            <p><strong>Monday - Saturday:</strong> 7:00 AM - 8:00 PM</p>
+                            <p><strong>Sunday:</strong> 9:00 AM - 1:00 PM (Doubt sessions only)</p>
+                            <p><strong>Admission Office:</strong> 10:00 AM - 6:00 PM (Mon-Sat)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="working-hours">
+                        <h4><i class="fas fa-info-circle"></i> Note:</h4>
+                        <p>For admission-related queries, please visit between 10:00 AM to 6:00 PM on weekdays. You can also fill the online admission form for faster processing.</p>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/@LakshyabhediOnlineClasses" target="_blank" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://wa.me/918709795750" target="_blank" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.facebook.com" target="_blank" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Contact Form -->
+                <div class="contact-info">
+                    <h2>Quick Contact Form</h2>
+                    <p>Fill this form and we'll get back to you within 24 hours.</p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" name="contactName" placeholder="Enter your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMobile">Mobile Number *</label>
+                            <input type="tel" id="contactMobile" name="contactMobile" placeholder="10-digit mobile number" required maxlength="10">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" name="contactEmail" placeholder="Enter your email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <select id="contactSubject" name="contactSubject" required>
+                                <option value="">Select Subject</option>
+                                <option value="admission">Admission Query</option>
+                                <option value="fee">Fee Structure</option>
+                                <option value="course">Course Details</option>
+                                <option value="faculty">Faculty Information</option>
+                                <option value="other">Other Query</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" name="contactMessage" rows="4" placeholder="Please describe your query in detail" required></textarea>
+                        </div>
+                        
+                        <div id="contactFormMessage" class="form-message"></div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-ripple">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Map -->
+    <section class="section-light">
+        <div class="container">
+            <h2>Our Location</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>How to Reach Us</h3>
+                    <p>Lakshyabhedi Coaching Institute is conveniently located in the heart of Patna at Bazar Samiti area, easily accessible from all parts of the city.</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4><i class="fas fa-bus" style="color: var(--primary-blue); margin-right: 10px;"></i> By Public Transport</h4>
+                        <p>The institute is well-connected by buses and auto-rickshaws. It's located near Shivshakti Nagar Chowk on Road No.1, Bazar Samiti.</p>
+                    </div>
+                    
+                    <div style="margin-top: 20px;">
+                        <h4><i class="fas fa-car" style="color: var(--primary-red); margin-right: 10px;"></i> By Private Vehicle</h4>
+                        <p>Ample parking space is available near the institute for students coming by bicycle, bike, or car.</p>
+                    </div>
+                    
+                    <div style="margin-top: 20px;">
+                        <h4><i class="fas fa-landmark" style="color: var(--primary-blue); margin-right: 10px;"></i> Landmarks</h4>
+                        <p>Near Shivshakti Nagar Chowk, Opposite Bazar Samiti Main Gate, Road No.1</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="map-placeholder">
+                        <div style="text-align: center;">
+                            <i class="fas fa-map-marked-alt" style="font-size: 3rem; margin-bottom: 15px; display: block; color: var(--primary-red);"></i>
+                            <h3>Location Map</h3>
+                            <p>Road No.1, Shivshakti Nagar Chowk</p>
+                            <p>Bazar Samiti, Patna – 800006</p>
+                            <a href="https://maps.google.com/?q=Lakshyabhedi+Coaching+Institute+Bazar+Samiti+Patna" target="_blank" class="btn btn-primary" style="margin-top: 15px;">Open in Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section>
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-question-circle" style="color: var(--primary-blue); margin-right: 10px;"></i> What are the admission dates?</h3>
+                        <p>Admissions are open throughout the year, but we recommend joining at the beginning of the academic session (April-June) for complete syllabus coverage.</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-question-circle" style="color: var(--primary-red); margin-right: 10px;"></i> Do you provide study materials?</h3>
+                        <p>Yes, we provide comprehensive study materials including notes, practice sheets, and sample papers for all subjects as part of the course fee.</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-question-circle" style="color: var(--primary-blue); margin-right: 10px;"></i> What is the batch size?</h3>
+                        <p>We maintain small batch sizes of 20-25 students to ensure personalized attention for each student.</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-question-circle" style="color: var(--primary-red); margin-right: 10px;"></i> Are there any discounts available?</h3>
+                        <p>We offer sibling discounts and scholarships for meritorious students. Please contact us for detailed information.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Contact -->
+    <section class="section-yellow">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2>Need Immediate Assistance?</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    For urgent queries or immediate assistance, you can directly call or WhatsApp us. We respond quickly to all inquiries.
+                </p>
+                <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+                    <a href="tel:+918709795750" class="btn btn-primary btn-ripple" style="font-size: 1.1rem; padding: 15px 30px;">
+                        <i class="fas fa-phone"></i> Call Now: 8709795750
+                    </a>
+                    <a href="https://wa.me/918709795750" target="_blank" class="btn btn-secondary btn-ripple" style="font-size: 1.1rem; padding: 15px 30px;">
+                        <i class="fab fa-whatsapp"></i> WhatsApp: 8709795750
+                    </a>
+                </div>
+                <p style="margin-top: 30px; font-style: italic;">Response time: Usually within 15 minutes during working hours</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <div class="logo-icon">L</div>
+                        <div class="logo-text">
+                            <h1>Lakshyabhedi Coaching</h1>
+                            <p>Education with Excellence since 2018</p>
+                        </div>
+                    </div>
+                    <p style="margin-top: 20px;">Providing quality education with discipline and dedication to help students achieve their academic goals.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Institute</a></li>
+                        <li><a href="faculty.html">Our Faculties</a></li>
+                        <li><a href="courses.html">Courses & Fees</a></li>
+                        <li><a href="admission.html">Admission Process</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Road No.1, Shivshakti Nagar Chowk, Bazar Samiti, Patna – 800006</p>
+                    <p><i class="fas fa-phone"></i> 8709795750, 7322859982</p>
+                    <p><i class="fas fa-clock"></i> Mon-Sat: 7:00 AM - 8:00 PM</p>
+                    <p><i class="fab fa-youtube"></i> Lakshyabhedi Online Classes</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 Lakshyabhedi Coaching Institute. All Rights Reserved. | Since 2018</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+918709795750" class="floating-btn floating-call">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918709795750" target="_blank" class="floating-btn floating-whatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <!-- Additional JS for Contact Form -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form elements
+                    const name = document.getElementById('contactName');
+                    const mobile = document.getElementById('contactMobile');
+                    const formMessage = document.getElementById('contactFormMessage');
+                    
+                    let isValid = true;
+                    
+                    // Reset previous error states
+                    const formGroups = contactForm.querySelectorAll('.form-group');
+                    formGroups.forEach(group => {
+                        group.classList.remove('error');
+                    });
+                    
+                    // Validate name
+                    if (!name.value.trim()) {
+                        showError(name, 'Please enter your name');
+                        isValid = false;
+                    }
+                    
+                    // Validate mobile number
+                    const mobileRegex = /^[6-9]\d{9}$/;
+                    if (!mobileRegex.test(mobile.value.trim())) {
+                        showError(mobile, 'Please enter a valid 10-digit mobile number');
+                        isValid = false;
+                    }
+                    
+                    // If form is valid, show success message
+                    if (isValid) {
+                        formMessage.textContent = 'Thank you! Your message has been sent successfully. We will contact you within 24 hours.';
+                        formMessage.className = 'form-message success';
+                        formMessage.style.display = 'block';
+                        
+                        // Reset form
+                        contactForm.reset();
+                        
+                        // Scroll to message
+                        formMessage.scrollIntoView({ behavior: 'smooth' });
+                        
+                        // Hide message after 5 seconds
+                        setTimeout(() => {
+                            formMessage.style.display = 'none';
+                        }, 5000);
+                    } else {
+                        formMessage.textContent = 'Please fix the errors in the form and try again.';
+                        formMessage.className = 'form-message error';
+                        formMessage.style.display = 'block';
+                    }
+                });
+                
+                // Real-time validation for mobile field
+                const mobileField = document.getElementById('contactMobile');
+                if (mobileField) {
+                    mobileField.addEventListener('input', function() {
+                        const value = this.value.trim();
+                        if (value && !/^[6-9]\d{0,9}$/.test(value)) {
+                            this.value = value.slice(0, -1);
+                        } else if (value.length > 10) {
+                            this.value = value.slice(0, 10);
+                        }
+                    });
+                }
+            }
+            
+            // Helper function to show error on form field
+            function showError(inputElement, message) {
+                const formGroup = inputElement.closest('.form-group');
+                formGroup.classList.add('error');
+                
+                // Remove existing error message
+                const existingError = formGroup.querySelector('.error-message');
+                if (existingError) {
+                    existingError.remove();
+                }
+                
+                // Add error message
+                const errorMessage = document.createElement('div');
+                errorMessage.className = 'error-message';
+                errorMessage.style.color = '#c62828';
+                errorMessage.style.fontSize = '0.9rem';
+                errorMessage.style.marginTop = '5px';
+                errorMessage.textContent = message;
+                
+                formGroup.appendChild(errorMessage);
+            }
+        });
+    </script>
+</body>
+</html>

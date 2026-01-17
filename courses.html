@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Lakshyabhedi Coaching Institute</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">L</div>
+                <div class="logo-text">
+                    <h1>Lakshyabhedi Coaching</h1>
+                    <p>Since 2018 | Patna</p>
+                </div>
+            </div>
+            
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="faculty.html">Our Faculties</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+                    <li><a href="admission.html">Admission</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav">
+            <button class="close-menu">&times;</button>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="faculty.html">Our Faculties</a></li>
+                <li><a href="courses.html" class="active">Courses</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="background: linear-gradient(rgba(25, 118, 210, 0.8), rgba(255, 193, 7, 0.8)); margin-top: 80px; padding: 100px 0 60px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Our Courses & Programs</h1>
+                <p class="hero-description">Comprehensive academic programs for Classes V to XII</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Introduction -->
+    <section>
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto 50px;">
+                <h2>Academic Programs</h2>
+                <p>Lakshyabhedi Coaching Institute offers structured academic programs for students from Class V to Class XII. Our courses are designed to provide comprehensive coverage of CBSE and Bihar Board syllabi with a focus on concept clarity and exam preparation.</p>
+                <p>We offer both Hindi and English medium instruction for all classes.</p>
+            </div>
+            
+            <!-- Course Filter (for future JS enhancement) -->
+            <div style="text-align: center; margin-bottom: 40px;">
+                <button class="btn btn-primary" onclick="filterCourses('all')" style="margin: 5px;">All Courses</button>
+                <button class="btn btn-secondary" onclick="filterCourses('school')" style="margin: 5px;">School (V-X)</button>
+                <button class="btn btn-secondary" onclick="filterCourses('senior')" style="margin: 5px;">Senior (XI-XII)</button>
+                <button class="btn btn-secondary" onclick="filterCourses('competitive')" style="margin: 5px;">Competitive</button>
+            </div>
+            
+            <!-- Course Cards -->
+            <div class="cards-container">
+                <!-- Class V-VII -->
+                <div class="card course-card" data-level="school">
+                    <div class="course-level">Class V-VII</div>
+                    <div class="card-icon red">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Primary & Middle School</h3>
+                        <p>Foundation building courses for young learners with focus on basic concepts and developing study habits.</p>
+                        <ul class="course-subjects">
+                            <li>Mathematics</li>
+                            <li>Science</li>
+                            <li>Social Studies</li>
+                            <li>English</li>
+                            <li>Hindi</li>
+                            <li>Sanskrit (Optional)</li>
+                        </ul>
+                        <p><strong>Features:</strong> Regular tests, parent meetings, activity-based learning</p>
+                    </div>
+                </div>
+                
+                <!-- Class VIII-X -->
+                <div class="card course-card" data-level="school">
+                    <div class="course-level">Class VIII-X</div>
+                    <div class="card-icon blue">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Secondary School</h3>
+                        <p>Comprehensive coaching for board exam preparation with emphasis on NCERT syllabus and sample papers.</p>
+                        <ul class="course-subjects">
+                            <li>Mathematics</li>
+                            <li>Science (Physics, Chemistry, Bio)</li>
+                            <li>Social Science</li>
+                            <li>English</li>
+                            <li>Hindi</li>
+                            <li>Computer (Optional)</li>
+                        </ul>
+                        <p><strong>Features:</strong> Board exam pattern, sample papers, doubt sessions</p>
+                    </div>
+                </div>
+                
+                <!-- Class XI-XII Science -->
+                <div class="card course-card" data-level="senior">
+                    <div class="course-level">Class XI-XII</div>
+                    <div class="card-icon yellow">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Science Stream</h3>
+                        <p>In-depth coaching for Physics, Chemistry, Mathematics, and Biology with practical knowledge and board preparation.</p>
+                        <ul class="course-subjects">
+                            <li>Physics</li>
+                            <li>Chemistry</li>
+                            <li>Mathematics/Biology</li>
+                            <li>English</li>
+                            <li>Physical Education</li>
+                        </ul>
+                        <p><strong>Features:</strong> Practical classes, NEET/JEE foundation, board focus</p>
+                    </div>
+                </div>
+                
+                <!-- Competitive Exams -->
+                <div class="card course-card" data-level="competitive">
+                    <div class="course-level">Competitive</div>
+                    <div class="card-icon red">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Competitive Exams Preparation</h3>
+                        <p>Specialized coaching for various competitive exams along with regular school curriculum.</p>
+                        <ul class="course-subjects">
+                            <li>NTSE Preparation</li>
+                            <li>Science Olympiad</li>
+                            <li>Math Olympiad</li>
+                            <li>BHU-CHS Entrance</li>
+                            <li>Other State Exams</li>
+                        </ul>
+                        <p><strong>Features:</strong> Special test series, study materials, expert guidance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaching Methodology -->
+    <section class="section-light">
+        <div class="container">
+            <h2>Our Teaching Approach</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-chalkboard-teacher" style="color: var(--primary-blue); margin-right: 10px;"></i> Digital Smart Classes</h3>
+                        <p>We use digital boards, projectors, and multimedia content to make learning interactive and engaging. Visual aids help in better understanding of complex concepts.</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-book" style="color: var(--primary-red); margin-right: 10px;"></i> NCERT Line-by-Line</h3>
+                        <p>Thorough coverage of NCERT textbooks with additional explanations, examples, and practice questions. We ensure students master their prescribed syllabus.</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-clipboard-list" style="color: var(--primary-blue); margin-right: 10px;"></i> Regular Assessments</h3>
+                        <p>Weekly tests, monthly exams, and mock board exams help track progress. Detailed performance analysis and feedback provided after each test.</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3><i class="fas fa-question-circle" style="color: var(--primary-red); margin-right: 10px;"></i> Doubt Clearing Sessions</h3>
+                        <p>Dedicated doubt clearing sessions and one-on-one attention ensure no student is left behind. Teachers are always accessible for queries.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Board Focus -->
+    <section>
+        <div class="container">
+            <h2>Board Exam Preparation</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>CBSE & Bihar Board Focus</h3>
+                    <p>We provide specialized coaching for both CBSE and Bihar Board students. Our teaching methodology is tailored to meet the specific requirements of each board.</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4>For CBSE Students:</h4>
+                        <ul class="mission-list">
+                            <li>NCERT textbook focus</li>
+                            <li>Sample paper practice</li>
+                            <li>Objective type questions</li>
+                            <li>Practical exam preparation</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="margin-top: 20px;">
+                        <h4>For Bihar Board Students:</h4>
+                        <ul class="mission-list">
+                            <li>State board syllabus coverage</li>
+                            <li>Previous year question papers</li>
+                            <li>Writing practice for long answers</li>
+                            <li>Model test papers</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Students in Classroom">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competitive Exams -->
+    <section class="section-yellow">
+        <div class="container">
+            <h2>Competitive Exams Preparation</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>NTSE (National Talent Search Exam)</h3>
+                        <p>Comprehensive coaching for Stage 1 and Stage 2 of NTSE with focus on MAT and SAT sections. Regular mock tests and study materials provided.</p>
+                        <p><strong>Eligibility:</strong> Class X students</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Science & Math Olympiad</h3>
+                        <p>Special training for National and International Olympiads in Physics, Chemistry, Biology, and Mathematics. Problem-solving techniques and advanced concepts covered.</p>
+                        <p><strong>Levels:</strong> School, Regional, National</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>BHU-CHS & Other Entrances</h3>
+                        <p>Preparation for BHU-CHS (Class 9 & 11 entrance), Sainik School, and other competitive entrance exams. Comprehensive study material and test series.</p>
+                        <p><strong>Exams:</strong> BHU-CHS, RIMC, Sainik School</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section-blue">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2>Ready to Begin Your Journey?</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    Join our courses and get the guidance you need to excel in your academic journey. Limited seats available for 2024-25 session.
+                </p>
+                <a href="admission.html" class="btn btn-primary btn-ripple" style="font-size: 1.1rem; padding: 15px 40px; margin-right: 15px;">Apply for Admission</a>
+                <a href="contact.html" class="btn btn-secondary btn-ripple" style="font-size: 1.1rem; padding: 15px 40px;">Contact for Details</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <div class="logo-icon">L</div>
+                        <div class="logo-text">
+                            <h1>Lakshyabhedi Coaching</h1>
+                            <p>Education with Excellence since 2018</p>
+                        </div>
+                    </div>
+                    <p style="margin-top: 20px;">Providing quality education with discipline and dedication to help students achieve their academic goals.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Institute</a></li>
+                        <li><a href="faculty.html">Our Faculties</a></li>
+                        <li><a href="courses.html">Courses & Fees</a></li>
+                        <li><a href="admission.html">Admission Process</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Road No.1, Shivshakti Nagar Chowk, Bazar Samiti, Patna – 800006</p>
+                    <p><i class="fas fa-phone"></i> 8709795750, 7322859982</p>
+                    <p><i class="fas fa-clock"></i> Mon-Sat: 7:00 AM - 8:00 PM</p>
+                    <p><i class="fab fa-youtube"></i> Lakshyabhedi Online Classes</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 Lakshyabhedi Coaching Institute. All Rights Reserved. | Since 2018</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:+918709795750" class="floating-btn floating-call">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/918709795750" target="_blank" class="floating-btn floating-whatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
